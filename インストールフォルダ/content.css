@@ -1,0 +1,70 @@
+.item-card__shop-name {
+  display: inline-flex !important;
+  align-items: center !important;
+  vertical-align: middle;
+}
+
+.booth-shop-filter-hide-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 15.2px;
+  min-width: 15.2px;
+  height: 15.2px;
+  margin: 0 0 0 5px;
+  padding: 0;
+  border: 1px solid #999;
+  border-radius: 3px;
+  background: #fff;
+  color: #555;
+  font: 12.8px/1 Arial, sans-serif;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.booth-shop-filter-hide-button:hover {
+  border-color: #c44;
+  background: #fff0f0;
+  color: #b22;
+}
+
+.booth-shop-filter-hidden-card {
+  display: none !important;
+}
+
+.booth-shop-filter-follow-area {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  gap: 8px !important;
+}
+
+.booth-shop-filter-follow-area > :not(.booth-shop-filter-shop-page-button) {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+}
+
+.booth-shop-filter-shop-page-button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 0;
+  margin: 0;
+  padding: 0 12px;
+  border: 1px solid #c66;
+  border-radius: 4px;
+  background: #fff;
+  color: #a33;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.booth-shop-filter-shop-page-button:hover {
+  background: #fff0f0;
+}

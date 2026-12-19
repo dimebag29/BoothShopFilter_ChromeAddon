@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "BOOTH ショップ非表示",
+  "version": "1.1.0",
+  "description": "BOOTHの商品検索結果で、指定したショップの商品をまとめて非表示にできます。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "BOOTH ショップ非表示",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://booth.pm/*",
+        "https://*.booth.pm/*"
+      ],
+      "exclude_matches": [
+        "https://manage.booth.pm/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
